@@ -26,6 +26,3 @@ Change the _**listings**_ in the file conf/web.xml from false to true to allow d
 ## Directory layout
 * /lib: store libraries to share between all applications
 * /conf: store configuration files
-
-***
-NOTE

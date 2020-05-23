@@ -9,14 +9,16 @@ When the right view is found, DispatcherServlet forwards the request along with 
 @ResponseBody
 
 ## Spring MVC work flow
+![Spring MVC working flow](https://codenuclear.com/wp-content/uploads/2017/08/Spring_Flow.jpg)
 1. The client send an HTTP request to a specific URL
 2. DispatcherServlet of Spring MVC receives the request
-3. It passes the request to a specific controller depending on the URL requested
-4. Controller returns a view name and model to DispatcherServlet
-5. DispatcherServlet consults view resolver until actual View is determined to render the output
-6. DispatcherServlet contacts the chosen view with model data and it renders the output depending on the model data
+3. DispatcherServlet will take the help of HandlerMapping and get to know the Controller class name
+4. Request transferred to corresponding controller, and then controller will process and returns ModelAndView object (contains Model data and View name) back to DispatcherServlet
+5. DispatcherServlet sends view name to ViewResolver to get the view page
+6. DispatcherServlet will pass the Model object to the View page to display the result
 7. The rendered output is returned to the client as a response
 
+Refer this: https://codenuclear.com/spring-mvc-flow-with-example
 ***
 ## To be continued
 ...
